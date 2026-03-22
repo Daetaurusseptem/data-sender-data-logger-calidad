@@ -1,0 +1,22 @@
+## Binaries
+*/bin/
+*/obj/
+*.dll
+*.exe
+*.pdb
+*.suo
+*.user
+*.userprefs
+*.DS_Store
+.vs/
+*.log
+
+## Packages
+*.nupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+## Environments
+.env
+config.json
