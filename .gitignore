@@ -1,6 +1,6 @@
 ## Binaries
-*/bin/
-*/obj/
+bin/
+obj/
 *.dll
 *.exe
 *.pdb
